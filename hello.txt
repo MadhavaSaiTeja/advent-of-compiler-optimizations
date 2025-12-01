@@ -1,0 +1,5 @@
+ADVENT OF COMPILER OPTIMIZATIONS 
+
+I will be documenting what I learn from the godbolt's advent of compiler optimizations here. 
+
+
